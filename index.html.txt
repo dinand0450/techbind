@@ -1,0 +1,247 @@
+index.html
+bouw.html
+klimaat.html
+contact.php
+style.css
+logo.png          ← (jouw tweede afbeelding)
+bouwfoto.jpg      ← (eerste afbeelding)
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#1f2430;
+}
+
+header{
+background:#1f2430;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+header img{
+height:50px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00b894;
+}
+
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+.services{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+width:260px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:#eaeaea;
+}
+
+.hero img{
+max-width:400px;
+width:90%;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+background:#00b894;
+color:white;
+padding:12px 25px;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+}
+
+form{
+max-width:500px;
+margin:auto;
+}
+
+form input, form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#00b894;
+color:white;
+padding:12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#1f2430;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+.services{
+flex-direction:column;
+align-items:center;
+}
+}
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechBind</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="TechBind Logo">
+<nav>
+<a href="index.html">Home</a>
+<a href="bouw.html">Bouw</a>
+<a href="klimaat.html">Klimaat</a>
+<a href="contact.php">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<img src="logo.png" alt="TechBind Groot Logo">
+<p>Technologie die verbindt</p>
+</section>
+
+<section class="section">
+<h2>Onze Diensten</h2>
+
+<a href="bouw.html">
+<img src="bouwfoto.jpg" alt="Bouw" style="width:300px; border-radius:10px;">
+</a>
+
+<p>Klik op de afbeelding om naar Bouw te gaan</p>
+
+</section>
+
+<footer>
+© 2026 TechBind
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bouw - TechBind</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<img src="logo.png">
+<nav>
+<a href="index.html">Home</a>
+<a href="bouw.html">Bouw</a>
+<a href="klimaat.html">Klimaat</a>
+<a href="contact.php">Contact</a>
+</nav>
+</header>
+
+<section class="section">
+<h2>Bouw</h2>
+<div class="services">
+<div class="card"><h3>Nieuwbouw</h3><p>Complete realisatie van woningen en bedrijfspanden.</p></div>
+<div class="card"><h3>Renovatie</h3><p>Verbouwing en verduurzaming van bestaande gebouwen.</p></div>
+<div class="card"><h3>Utiliteitsbouw</h3><p>Kantoren en bedrijfshallen op maat gebouwd.</p></div>
+<div class="card"><h3>Installatietechniek</h3><p>Elektro- en waterinstallaties volledig verzorgd.</p></div>
+</div>
+</section>
+
+<footer>© 2026 TechBind</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - TechBind</title>
+<link rel="stylesheet" href="style.css">
+
+<meta name="description" content="Neem contact op met TechBind voor bouw en klimaattechniek">
+<meta name="author" content="J. Dijkema">
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="TechBind Logo">
+<nav>
+<a href="index.html">Home</a>
+<a href="bouw.html">Bouw</a>
+<a href="klimaat.html">Klimaat</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="section">
+<h2>Contact</h2>
+
+<p><strong>Email:</strong> jd.dijkema@student.alfa-college.nl</p>
+<p><strong>Telefoon:</strong> +31 6 12345678</p>
+<p><strong>Werkgebied:</strong> Nederland</p>
+
+<form action="https://formspree.io/f/xqapwexample" method="POST">
+<input type="text" name="naam" placeholder="Naam" required>
+<input type="email" name="email" placeholder="Email" required>
+<textarea name="bericht" rows="5" placeholder="Uw bericht" required></textarea>
+
+<button type="submit">Versturen</button>
+</form>
+
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.062!2d4.895168!3d52.370216"
+width="100%" height="300" style="border:0;" loading="lazy">
+</iframe>
+
+</section>
+
+<footer>© 2026 TechBind</footer>
+
+</body>
+</html>
